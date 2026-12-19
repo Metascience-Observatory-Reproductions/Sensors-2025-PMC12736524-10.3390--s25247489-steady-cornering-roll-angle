@@ -1,0 +1,3 @@
+HIT Table S1 rollangle rows 1-200: MATLAB randn, rng(21), draws from 0: 167 repeated ratios (median over offsets 1)
+HIT Table S1 rollangle rows 774-973: MATLAB randn, rng(21), draws from 773: 127 repeated ratios (median over offsets 1)
+34 columns, 2176 column-window x stream tests, 32 streams (16 seeds), offsets 0-11800: 2 hits

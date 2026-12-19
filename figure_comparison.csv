@@ -1,0 +1,3 @@
+panel,plotted,file values,pixel columns compared,agree,tolerance,median |offset| (px),"same levels, other rng seeds: agree",other seeds: median |offset| (px)
+Fig. 2b,pink 'test' line (middle of the line in each pixel column),"Table S1 rollangle, 973 values (973 reproduced)",608,383,3 px (0.079 deg),2.2,194-237,3.9-4.6
+Fig. 2b,dashed blue '8-DOF' line (middle of the dash in each pixel column),"Table S2 rollangle, 390 values (none reproduced)",438,438,3 px (0.079 deg),,,
