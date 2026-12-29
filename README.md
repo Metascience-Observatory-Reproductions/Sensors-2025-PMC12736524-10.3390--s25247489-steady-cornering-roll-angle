@@ -318,6 +318,7 @@ cover the rest of the reproduction.
 | `search_other_columns.py` | searches all columns of Tables S1–S14 for level + k × draw |
 | `screen/` | output of that search and of `rngdetect screen` on the test-data columns |
 | `make_overlays.py`, `overlays/figure_2b_overlay.png`, `figure_comparison.csv` | Figure 2b compared with Tables S1 and S2 |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `readme_table.py` | prints the table in "Published vs generated values" |
 | `requirements.txt` | Python packages |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, and the `compare.csv` they write |
@@ -329,7 +330,7 @@ pip install -r requirements.txt
 python replay.py
 python checks.py
 octave --no-gui --quiet replay.m
-python make_overlays.py      # needs sources/10.3390--s25247489.pdf (the article PDF)
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 
